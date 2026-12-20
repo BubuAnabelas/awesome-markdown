@@ -122,6 +122,8 @@ _Please read the [contribution guidelines](.github/contributing.md) before contr
 
 ### Converters
 
+- [Page2MD](https://newkwlab.com/page2md/) - Turn any web page into clean, LLM-ready Markdown via API, MCP or web UI. ![Globe][globe]
+
 > Convert Markdown to other formats and vice versa.
 
 - [csvtomd](https://github.com/mplewis/csvtomd) - Convert your CSV files into Markdown tables. ![Mac OS X][macosx] ![Linux][linux] ![Windows][windows]
