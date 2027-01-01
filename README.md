@@ -68,6 +68,7 @@ _Please read the [contribution guidelines](.github/contributing.md) before contr
 - [Svbtle](https://svbtle.com/) - Blogging platform designed to help you think.
 - [Vuepress](https://vuepress.vuejs.org/) - Minimalistic Vue-powered static site generator.
 - [Laravel CommonMark Blog](https://github.com/spekulatius/laravel-commonmark-blog) - Static-generator to use with Laravel. Utilizes CommonMark and FrontMatter and publishes directly into the `public`-folder.
+- [Claude to PDF](https://neocortexai.in/claude-to-pdf) - Chrome extension to export Claude.ai conversations and artifacts to Markdown, styled PDF, and JSON locally.
 
 ## Libraries
 
